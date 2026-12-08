@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistani Street Food Cultural Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+   <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">Street Food of Pakistan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="food-stalls.html">Food Stalls</a></li>
+          <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="cultural-exp.html">Cultural Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="markets.html">Food Stories & Shop </a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+        <div class="container text-center">
+            <p class="lead mb-4">Discover the heart and soul of Pakistan through its street food culture</p>
+            <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#shareStoryModal">
+                Share Your Story
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Stories Section -->
+    <section id="featured" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Featured Stories</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card story-card h-100">
+                        <img src="images/gol-gappa.jpg" class="card-img-top" alt="Street Food Story">
+                        <span class="badge bg-primary category-badge">Unexpected Delights</span>
+                        <div class="card-body">
+                            <h5 class="card-title">The Perfect Golgappa</h5>
+                            <p class="card-text">Discovering the best golgappa in Lahore on street food...</p>
+                            <button class="btn btn-outline-primary" onclick="showStoryModal('The Perfect Golgappa')">Read More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card story-card h-100">
+                        <img src="images/chai.jpg" class="card-img-top" alt="Cultural Connection">
+                        <span class="badge bg-success category-badge">Cultural Connections</span>
+                        <div class="card-body">
+                            <h5 class="card-title">Chai with Strangers</h5>
+                            <p class="card-text">An unexpected invitation for chai led to a heartwarming cultural exchange...</p>
+                            <button class="btn btn-outline-primary" onclick="showStoryModal('Chai with Strangers')">Read More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card story-card h-100">
+                        <img src="images/paratha.jpg" class="card-img-top" alt="Family Tradition">
+                        <span class="badge bg-warning category-badge">Family Traditions</span>
+                        <div class="card-body">
+                            <h5 class="card-title">Grandmother's Secret Recipe</h5>
+                            <p class="card-text">Learning to make parathas from my grandmother brought back childhood memories...</p>
+                            <button class="btn btn-outline-primary" onclick="showStoryModal('Grandmother\'s Secret Recipe')">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Taste Memories Wall -->
+    <section id="memories" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Taste Memories Wall</h2>
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div id="memoriesWall">
+                        <!-- Memories will be dynamically added here -->
+                    </div>
+                    <div class="text-center mt-4">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#memoryModal">
+                            Add Your Memory
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Street Food Shop</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="images/gg-kit.webp" class="card-img-top" alt="Cooking Kit">
+                        <div class="card-body">
+                            <h5 class="card-title">Golgappa Making Kit</h5>
+                            <p class="card-text">Full kit with ingredients and instructions</p>
+                            <p class="card-text"><strong>$29.99</strong></p>
+                            <button class="btn btn-primary" onclick="addToCart('Golgappa Making Kit')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="images/spice-box.jpg" class="card-img-top" alt="Spice Box">
+                        <div class="card-body">
+                            <h5 class="card-title">Street Food Spice Box</h5>
+                            <p class="card-text">Essential spices for Pakistani street food</p>
+                            <p class="card-text"><strong>$19.99</strong></p>
+                            <button class="btn btn-primary" onclick="addToCart('Street Food Spice Box')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="images/cook-book.jpg" class="card-img-top" alt="Recipe Book">
+                        <div class="card-body">
+                            <h5 class="card-title">Street Food Recipe Book</h5>
+                            <p class="card-text">Collection of authentic recipes</p>
+                            <p class="card-text"><strong>$24.99</strong></p>
+                            <button class="btn btn-primary" onclick="addToCart('Street Food Recipe Book')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Button -->
+    <div class="fixed-bottom-right">
+        <button class="btn btn-primary rounded-circle p-3" data-bs-toggle="modal" data-bs-target="#cartModal">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="badge bg-danger" id="cartCount">0</span>
+        </button>
+    </div>
+
+    <!-- Share Story Modal -->
+    <div class="modal fade" id="shareStoryModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Share Your Story</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="storyForm">
+                        <div class="mb-3">
+                            <label class="form-label">Title</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Category</label>
+                            <select class="form-select">
+                                <option>Unexpected Delights</option>
+                                <option>Cultural Connections</option>
+                                <option>Family Food Traditions</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Your Story</label>
+                            <textarea class="form-control" rows="5" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Upload Photos</label>
+                            <input type="file" class="form-control" accept="image/*">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="submitStory()">Submit Story</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Memory Modal -->
+    <div class="modal fade" id="memoryModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Add Your Memory</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="memoryForm">
+                        <div class="mb-3">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Your Memory (280 characters max)</label>
+                            <textarea class="form-control" maxlength="280" rows="3" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Location</label>
+                            <input type="text" class="form-control" placeholder="City, Country" required>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="submitMemory()">Share Memory</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="modal fade" id="cartModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Shopping Cart</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="cartItems">
+                        <!-- Cart items will be dynamically added here -->
+                    </div>
+                    <div class="text-end mt-3">
+                        <h5>Total: $<span id="cartTotal">0.00</span></h5>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="checkout()">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Story Display Modal -->
+    <div class="modal fade" id="storyDisplayModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="storyDisplayTitle"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="storyDisplayContent">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Cart functionality
+        let cart = [];
+        let cartTotal = 0;
+
+        function addToCart(item) {
+            let price = 0;
+            switch(item) {
+                case 'Golgappa Making Kit':
+                    price = 29.99;
+                    break;
+                case 'Street Food Spice Box':
+                    price = 19.99;
+                    break;
+                case 'Street Food Recipe Book':
+                    price = 24.99;
+                    break;
+            }
+            
+            cart.push({item, price});
+            updateCart();
+            
+            // Show success message
+            alert(`${item} added to cart!`);
+        }
+
+        function updateCart() {
+            const cartItems = document.getElementById('cartItems');
+            const cartCount = document.getElementById('cartCount');
+            const cartTotalElement = document.getElementById('cartTotal');
+            
+            cartItems.innerHTML = '';
+            cartTotal = 0;
+            
+            cart.forEach((item, index) => {
+                cartTotal += item.price;
+                cartItems.innerHTML += `
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>${item.item}</span>
+                        <div>
+                            <span class="me-3">$${item.price.toFixed(2)}</span>
+                            <button class="btn btn-sm btn-danger" onclick="removeFromCart(${index})">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            cartCount.textContent = cart.length;
+            cartTotalElement.textContent = cartTotal.toFixed(2);
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCart();
+        }
+
+        function checkout() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            
+            alert('Thank you for your purchase! Total: $' + cartTotal.toFixed(2));
+            cart = [];
+            updateCart();
+            
+            // Close the cart modal
+            const cartModal = bootstrap.Modal.getInstance(document.getElementById('cartModal'));
+            cartModal.hide();
+        }
+
+        // Story functionality
+        const stories = {
+            'The Perfect Golgappa': {
+                title: 'The Perfect Golgappa',
+                content: `<div class="mb-4">
+                    <img src="/api/placeholder/800/400" class="img-fluid rounded mb-3" alt="Golgappa">
+                    <p>It was a warm evening in Lahore when I stumbled upon this tiny street cart in the bustling Food Street. The vendor, an elderly gentleman with kind eyes and weathered hands, had been serving golgappas for over 40 years.</p>
+                    <p>His secret? A special blend of spices passed down through generations and water infused with mint and tamarind that he prepared fresh every morning. The crispy shells were perfectly round, and the filling was a harmonious blend of spicy, sweet, and tangy flavors.</p>
+                    <p>That single bite changed everything I thought I knew about street food. It wasn't just about the taste – it was about tradition, passion, and the stories behind every plate served.</p>
+                </div>`
+            },
+            'Chai with Strangers': {
+                title: 'Chai with Strangers',
+                content: `<div class="mb-4">
+                    <img src="/api/placeholder/800/400" class="img-fluid rounded mb-3" alt="Chai">
+                    <p>Lost in the winding streets of old Karachi, I was drawn to a small chai dhaba by the aroma of freshly brewed tea. As I stood there uncertain, a group of locals invited me to join their daily chai ritual.</p>
+                    <p>For the next two hours, we shared stories, laughter, and countless cups of the most amazing cardamom-spiced chai. They taught me about their traditions, their favorite street foods, and the art of proper chai appreciation.</p>
+                    <p>What started as a simple cup of tea turned into a beautiful lesson about Pakistani hospitality and the way food brings people together.</p>
+                </div>`
+            },
+            "Grandmother's Secret Recipe": {
+                title: "Grandmother's Secret Recipe",
+                content: `<div class="mb-4">
+                    <img src="/api/placeholder/800/400" class="img-fluid rounded mb-3" alt="Paratha">
+                    <p>Every morning, my grandmother would wake up before dawn to prepare the dough for her famous parathas. As a child, I would watch in amazement as she expertly rolled out the dough, creating perfectly layered circles.</p>
+                    <p>Years later, when I finally learned her technique, I understood that the secret wasn't just in the ingredients – it was in the patience, the love, and the stories she shared while cooking. Each paratha carried memories of early mornings, family gatherings, and lessons passed down through generations.</p>
+                    <p>Today, whenever I make parathas, I'm transported back to those precious moments in her kitchen.</p>
+                </div>`
+            }
+        };
+
+        function showStoryModal(storyId) {
+            const story = stories[storyId];
+            const modal = new bootstrap.Modal(document.getElementById('storyDisplayModal'));
+            document.getElementById('storyDisplayTitle').textContent = story.title;
+            document.getElementById('storyDisplayContent').innerHTML = story.content;
+            modal.show();
+        }
+
+        // Memory Wall functionality
+        const memories = [
+            { name: 'Ahmed', memory: 'The taste of fresh samosas on a rainy day in Islamabad - pure bliss!', location: 'Islamabad, Pakistan' },
+            { name: 'Sarah', memory: 'Found the best nihari in a tiny shop in Lahore. The owner shared his 50-year-old recipe story.', location: 'Lahore, Pakistan' }
+        ];
+
+        function submitMemory() {
+            const form = document.getElementById('memoryForm');
+            const name = form.querySelector('input[type="text"]').value;
+            const memory = form.querySelector('textarea').value;
+            const location = form.querySelector('input[placeholder="City, Country"]').value;
+
+            if (name && memory && location) {
+                memories.push({ name, memory, location });
+                updateMemoriesWall();
+                
+                // Close modal and reset form
+                const modal = bootstrap.Modal.getInstance(document.getElementById('memoryModal'));
+                modal.hide();
+                form.reset();
+            }
+        }
+
+        function updateMemoriesWall() {
+            const wall = document.getElementById('memoriesWall');
+            wall.innerHTML = '';
+            
+            memories.forEach(memory => {
+                wall.innerHTML += `
+                    <div class="taste-memory">
+                        <div class="d-flex justify-content-between mb-2">
+                            <strong>${memory.name}</strong>
+                            <small class="text-muted">${memory.location}</small>
+                        </div>
+                        <p class="mb-0">${memory.memory}</p>
+                    </div>
+                `;
+            });
+        }
+
+        function submitStory() {
+            const form = document.getElementById('storyForm');
+            // In a real application, this would send data to a server
+            alert('Thank you for sharing your story! It will be reviewed and published soon.');
+            form.reset();
+            const modal = bootstrap.Modal.getInstance(document.getElementById('shareStoryModal'));
+            modal.hide();
+        }
+
+        // Initialize the memory wall on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateMemoriesWall();
+        });
+    </script>
+</body>
+</html>

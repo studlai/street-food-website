@@ -1,0 +1,422 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistani Street Food Cultural Experience</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/index-style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">Street Food of Pakistan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="food-stalls.html">Food Stalls</a></li>
+          <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="cultural-exp.html">Cultural Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="markets.html">Food Stories & Shop </a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Hero Section with Video -->
+  <div class="hero-section">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="videos/WELCOME.mp4" type="video/mp4">
+    </video>
+    <div class="hero-content">
+      <h1>Discover Pakistan's Street Food Culture</h1>
+      <p>Indulge in flavors from vibrant food stalls across the country!</p>
+    </div>
+  </div>
+  <!-- Search Bar -->
+<div class="container search-bar mt-5">
+  <div class="search-wrapper">
+    <input type="text" class="form-control" id="searchInput" placeholder="Search for a city...">
+    <div class="city-filters mt-2">
+      <button class="city-filter-btn active" data-city="all">All Cities</button>
+      <button class="city-filter-btn" data-city="karachi">Karachi</button>
+      <button class="city-filter-btn" data-city="lahore">Lahore</button>
+      <button class="city-filter-btn" data-city="peshawar">Peshawar</button>
+    </div>
+  </div>
+</div>
+  <!-- Famous Street Food Regions Section -->
+  <div class="container regions-section">
+    <h2 class="text-center mb-5">Famous Street Food Cities in Pakistan</h2>
+    <div class="row" id="regionContainer">
+      <div class="col-md-4 mb-4">
+        <div class="card region-card" data-name="Karachi">
+          <img src="images/karachi.jpg" class="card-img-top region-img" alt="Karachi Street Food">
+          <div class="card-body text-center">
+            <h5 class="card-title">Karachi</h5>
+            <p class="card-text">Explore the bustling food streets of Karachi, known for spicy and bold flavors.</p>
+            <button class="learn-more-btn" onclick="window.location.href='food-stalls.html#karachi'">Learn More</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card region-card" data-name="Lahore">
+          <img src="images/lahore.jpg" class="card-img-top region-img" alt="Lahore Street Food">
+          <div class="card-body text-center">
+            <h5 class="card-title">Lahore</h5>
+            <p class="card-text">Lahore, the heart of Pakistan, offers rich and savory street food like no other.</p>
+            <button class="learn-more-btn" onclick="window.location.href='food-stalls.html#lahore'">Learn More</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card region-card" data-name="Peshawar">
+          <img src="images/peshawar.jpg" class="card-img-top region-img" alt="Peshawar Street Food">
+          <div class="card-body text-center">
+            <h5 class="card-title">Peshawar</h5>
+            <p class="card-text">Taste the traditional, mouth-watering street foods of Peshawar, rich in history.</p>
+            <button class="learn-more-btn" onclick="window.location.href='food-stalls.html#peshawar'">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- Food Stories Section -->
+<div class="container my-5">
+    <h2 class="text-center mb-4">Latest Food Stories</h2>
+    <div class="row">
+      <!-- Blog Post Card for Karachi -->
+      <div class="col-md-6 blog-post">
+        <div class="card">
+          <!-- Mini-Carousel for Karachi Blog Post Card -->
+          <div id="carouselExample1" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="images/blog-karachi.jpg" class="d-block w-100 small-image" alt="Image 1">
+              </div>
+              <div class="carousel-item">
+                <img src="images/blog-karachi2.jpg" class="d-block w-100 small-image" alt="Image 2">
+              </div>
+              <div class="carousel-item">
+                <img src="images/blog-karachi3.jpg" class="d-block w-100 small-image" alt="Image 3">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample1" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample1" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+          
+          <!-- Blog Post Content for Karachi -->
+          <div class="card-body">
+            <h5 class="card-title">History of Karachi's Biryani</h5>
+            <p class="card-text">Discover how this iconic dish is a symbol of Karachi's street food</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <small class="text-muted">3 days ago</small>
+              <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#blogModal1">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post Card for Lahore -->
+      <div class="col-md-6 blog-post">
+        <div class="card">
+          <!-- Mini-Carousel for Lahore Blog Post Card -->
+          <div id="carouselExample2" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="images/LHR1.jpg" class="d-block w-100 small-image" alt="Image 1">
+              </div>
+              <div class="carousel-item">
+                <img src="images/lahore-blog2.jpg" class="d-block w-100 small-image" alt="Image 2">
+              </div>
+              <div class="carousel-item">
+                <img src="images/lahore-blog3.jpg" class="d-block w-100 small-image" alt="Image 3">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample2" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample2" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+  
+          <!-- Blog Post Content for Lahore -->
+          <div class="card-body">
+            <h5 class="card-title">Exploring Lahore's Street Gems</h5>
+            <p class="card-text">Join us on a journey to discover Lahore's vibrant food scene...</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <small class="text-muted">5 days ago</small>
+              <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#blogModal2">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>  
+  
+  <!-- Modal Popup for Karachi Blog Post -->
+<div class="modal fade" id="blogModal1" tabindex="-1" aria-labelledby="blogModalLabel1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header blog-modal-header">
+        <div class="modal-header-content">
+          <span class="blog-category">Food History</span>
+          <h5 class="modal-title" id="blogModalLabel1">The History of Karachi's Biryani</h5>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar-alt"></i> 3 days ago</span>
+            <span><i class="far fa-user"></i> By Food Explorer</span>
+          </div>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body blog-modal-body">
+        <div class="featured-image-wrapper">
+          <img src="images/blog-karachi.jpg" class="featured-image" alt="Karachi Biryani">
+        </div>
+        <div class="blog-content">
+          <p class="blog-intro">Step into the aromatic world of Karachi's most beloved dish - the legendary biryani that has captured hearts across generations.</p>
+          
+          <p>Known for its unique blend of spices and fragrant rice, Karachi-style biryani is beloved across the 
+          city and draws crowds from all over. In this video, we join Irfan Junejo as they explore one of 
+          Karachi's most iconic biryani spots, capturing the flavors and excitement that make this dish a local 
+          favorite.</p>
+          
+          <div class="video-container">
+            <video class="w-100 small-video mb-3" controls>
+              <source src="videos/karachiblog.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="quote-box">
+            <i class="fas fa-quote-left"></i>
+            <p>This clip is in Urdu, adding an authentic touch for viewers who want to experience Karachi's
+            biryani culture firsthand.</p>
+          </div>
+
+          <div class="engagement-section">
+            <div class="tags">
+              <span class="tag">#KarachiBiryani</span>
+              <span class="tag">#StreetFood</span>
+              <span class="tag">#PakistaniCuisine</span>
+            </div>
+            
+            <div class="interaction-buttons">
+              <button class="btn btn-custom me-2" id="likeButton1" onclick="toggleLike('likeButton1')">
+                <i class="fas fa-heart"></i> Like
+              </button>
+              <button class="btn btn-custom" onclick="openCommentBox('commentBox1')">
+                <i class="fas fa-comment"></i> Comment
+              </button>
+            </div>
+          </div>
+
+          <div id="commentBox1" class="comment-box mt-4" style="display: none;">
+            <h6 class="comment-header">Leave a Comment</h6>
+            <textarea id="commentInput1" class="form-control" placeholder="Share your thoughts..."></textarea>
+            <button class="btn btn-submit mt-2" onclick="submitComment('commentInput1', 'comments1')">Post Comment</button>
+          </div>
+
+          <div id="commentsList1" class="comments-section">
+            <h6 class="comments-header">Comments</h6>
+            <ul id="comments1" class="comments-list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal Popup for Lahore Blog Post -->
+<div class="modal fade" id="blogModal2" tabindex="-1" aria-labelledby="blogModalLabel2" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header blog-modal-header">
+        <div class="modal-header-content">
+          <span class="blog-category">Food Adventures</span>
+          <h5 class="modal-title" id="blogModalLabel2">Exploring Lahore's Street Food Gems</h5>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar-alt"></i> 5 days ago</span>
+            <span><i class="far fa-user"></i> By Food Explorer</span>
+          </div>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body blog-modal-body">
+        <div class="featured-image-wrapper">
+          <img src="images/lhr22.jpg" class="featured-image" alt="Lahore Street Food">
+        </div>
+        <div class="blog-content">
+          <p class="blog-intro">Join us on a flavorful journey through the bustling streets of Lahore, where every corner tells a delicious story of culinary tradition.</p>
+          
+          <p>One of the unique highlights of Lahore's street food scene is the humble yet extraordinary street 
+          sandwich. Made with freshly toasted bread and layered with a combination of spicy chutneys and perfectly
+          seasoned chicken, this sandwich captures the essence of Lahore's bold flavors and creativity.</p>
+          
+          <div class="image-gallery">
+            <div class="row g-3 mb-4">
+              <div class="col-4">
+                <img src="images/lahore-blog2.jpg" class="gallery-img" alt="Lahore Food Scene 1">
+              </div>
+              <div class="col-4">
+                <img src="images/lahore-blog3.jpg" class="gallery-img" alt="Lahore Food Scene 2">
+              </div>
+              <div class="col-4">
+                <img src="images/LHR1.jpg" class="gallery-img" alt="Lahore Food Scene 3">
+              </div>
+            </div>
+          </div>
+          <div class="highlights-section">
+            <h6>Must-Try Street Foods in Lahore:</h6>
+            <ul class="highlights-list">
+              <li><i class="fas fa-utensils"></i> Spicy Street Sandwiches</li>
+              <li><i class="fas fa-utensils"></i> Tawa Chicken</li>
+              <li><i class="fas fa-utensils"></i> Lahori Chargha</li>
+              <li><i class="fas fa-utensils"></i> Fresh Fruit Chaat</li>
+            </ul>
+          </div>
+
+          <div class="engagement-section">
+            <div class="tags">
+              <span class="tag">#LahoreFood</span>
+              <span class="tag">#StreetFood</span>
+              <span class="tag">#FoodieParadise</span>
+              <span class="tag">#LahoreLahoreAy</span>
+            </div>
+            
+            <div class="interaction-buttons">
+              <button class="btn btn-custom me-2" id="likeButton2" onclick="toggleLike('likeButton2')">
+                <i class="fas fa-heart"></i> Like
+              </button>
+              <button class="btn btn-custom" onclick="openCommentBox('commentBox2')">
+                <i class="fas fa-comment"></i> Comment
+              </button>
+            </div>
+          </div>
+
+          <div id="commentBox2" class="comment-box mt-4" style="display: none;">
+            <h6 class="comment-header">Leave a Comment</h6>
+            <textarea id="commentInput2" class="form-control" placeholder="Share your thoughts..."></textarea>
+            <button class="btn btn-submit mt-2" onclick="submitComment('commentInput2', 'comments2')">Post Comment</button>
+          </div>
+
+          <div id="commentsList2" class="comments-section">
+            <h6 class="comments-header">Comments</h6>
+            <ul id="comments2" class="comments-list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <script>
+    // Enhanced search and filter functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      const searchInput = document.getElementById('searchInput');
+      const filterButtons = document.querySelectorAll('.city-filter-btn');
+      const regionCards = document.querySelectorAll('.region-card');
+      
+      // Function to filter cards
+      function filterCards(searchTerm, selectedCity) {
+        regionCards.forEach(card => {
+          const cardCity = card.getAttribute('data-name').toLowerCase();
+          const matchesSearch = cardCity.includes(searchTerm.toLowerCase());
+          const matchesFilter = selectedCity === 'all' || cardCity === selectedCity;
+          
+          if (matchesSearch && matchesFilter) {
+            card.style.display = 'block';
+            card.closest('.col-md-4').style.display = 'block';
+          } else {
+            card.style.display = 'none';
+            card.closest('.col-md-4').style.display = 'none';
+          }
+        });
+      }
+      
+      // Search input event listener
+      searchInput.addEventListener('input', (e) => {
+        const activeFilter = document.querySelector('.city-filter-btn.active');
+        filterCards(e.target.value, activeFilter.getAttribute('data-city'));
+      });
+      
+      // Filter buttons click handlers
+      filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          // Update active state
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          button.classList.add('active');
+          
+          // Filter cards
+          const selectedCity = button.getAttribute('data-city');
+          filterCards(searchInput.value, selectedCity);
+          
+          // Update search placeholder
+          if (selectedCity === 'all') {
+            searchInput.placeholder = 'Search for a city...';
+          } else {
+            searchInput.placeholder = `Searching in ${selectedCity.charAt(0).toUpperCase() + selectedCity.slice(1)}...`;
+            searchInput.value = ''; // Clear search when selecting a city
+          }
+        });
+      });
+    });
+    </script>
+        <style>
+        /* CSS to set the height of images and videos */
+        .small-image {
+          height: 400px; /* Set desired height for images */
+          object-fit: cover; /* Ensure the image covers the area without distortion */
+        }
+        
+        .small-video {
+          height: 500px; /* Set desired height for video */
+        }
+      </style>
+<script>
+  // Functionality for like buttons and comments
+  function toggleLike(buttonId) {
+    const button = document.getElementById(buttonId);
+    button.classList.toggle("btn-danger");
+    button.classList.toggle("btn-outline-danger");
+    button.innerHTML = button.classList.contains("btn-danger") ? "❤️ Liked" : "❤️ Like";
+  }
+
+  function openCommentBox(commentBoxId) {
+    const commentBox = document.getElementById(commentBoxId);
+    commentBox.style.display = commentBox.style.display === "none" ? "block" : "none";
+  }
+
+  function submitComment(inputId, commentsListId) {
+    const commentInput = document.getElementById(inputId);
+    const commentText = commentInput.value.trim();
+    if (commentText) {
+      const commentsList = document.getElementById(commentsListId);
+      const li = document.createElement("li");
+      li.textContent = commentText; // Set the text of the comment
+      commentsList.appendChild(li); // Append to the list
+      commentInput.value = ""; // Clear the textarea
+    }
+  }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.min.js"></script>
+
+<!-- Add Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+</body>
+</html>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

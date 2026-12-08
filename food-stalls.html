@@ -1,0 +1,177 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistani Street Food Cultural Experience</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light py-3">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Street Food of Pakistan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="food-stalls.html">Food Stalls</a></li>
+          <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="cultural-exp.html">Cultural Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="markets.html">Food Stories & Shop </a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Explore Food Stalls by Region</h2>
+
+    <!-- Karachi Section -->
+    <div class="city-section" id="karachi" style="background-image: url('images/blog-karachi3.jpg');">
+      <div class="city-overlay"></div>
+      <div class="city-content">
+        <h3>Karachi</h3>
+        <p>Discover Karachi’s spicy street delights like Biryani, Bun Kebab, and Chaat.</p>
+        <button class="btn btn-food" data-bs-toggle="modal" data-bs-target="#karachiModal">Explore Karachi Street Food</button>
+      </div>
+    </div>
+
+    <!-- Lahore Section -->
+    <div class="city-section" id="lahore" style="background-image: url('images/lhr-bg.jpg');">
+      <div class="city-overlay"></div>
+      <div class="city-content">
+        <h3>Lahore</h3>
+        <p>Explore the flavors of Lahore’s food stalls: Nihari, Paye, Lassi, and more!</p>
+        <button class="btn btn-food" data-bs-toggle="modal" data-bs-target="#lahoreModal">Explore Lahore Street Food</button>
+      </div>
+    </div>
+
+    <!-- Peshawar Section -->
+    <div class="city-section" id="peshawar" style="background-image: url('images/pesh-bg.jpg');">
+      <div class="city-overlay"></div>
+      <div class="city-content">
+        <h3>Peshawar</h3>
+        <p>Try the famous Chapli Kebab, Dumba Karahi, and other rich dishes from Peshawar.</p>
+        <button class="btn btn-food" data-bs-toggle="modal" data-bs-target="#peshawarModal">Explore Peshawar Street Food</button>
+      </div>
+    </div>
+
+    <!-- Karachi Modal -->
+    <div class="modal fade" id="karachiModal" tabindex="-1" aria-labelledby="karachiModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="karachiModalLabel">Karachi Street Food</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Karachi is known for its diverse and spicy street food. Must-try dishes include:</p>
+            <div class="row">
+              <div class="col-md-4">
+                <img src="images/khc-1.jpg" class="img-fluid" alt="Biryani">
+                <h4>Biryani</h4>
+                <p>A flavorful rice dish made with spices and meat (or vegetables).</p>
+                <p><strong>Location:</strong> Burns Road</p>
+              </div>
+              <div class="col-md-4">
+                <img src="images/khc-2.jpg" class="img-fluid" alt="Bun Kebab">
+                <h4>Bun Kebab</h4>
+                <p>A popular street burger with spicy patties and chutney.</p>
+                <p><strong>Location:</strong> tariq road</p>
+              </div>
+              <div class="col-md-4">
+                <img src="images/khc-3.jpg" class="img-fluid" alt="Chaat">
+                <h4>Chaat</h4>
+                <p>A tangy and spicy snack made with chickpeas, potatoes, and tamarind sauce.</p>
+                <p><strong>Location:</strong> Boat Basin</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lahore Modal -->
+    <div class="modal fade" id="lahoreModal" tabindex="-1" aria-labelledby="lahoreModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="lahoreModalLabel">Lahore Street Food</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Lahore offers rich and flavorful street food. Famous dishes include:</p>
+            <div class="row">
+              <div class="col-md-4">
+                <img src="images/lhr-1.jpg" class="img-fluid" alt="Nihari">
+                <h4>Nihari</h4>
+                <p>A slow-cooked beef stew, traditionally eaten for breakfast.</p>
+                <p><strong>Location:</strong> Old Lahore</p>
+              </div>
+              <div class="col-md-4">
+                <img src="images/lhr-2.jpg" class="img-fluid" alt="Karahi">
+                <h4>Karahi</h4>
+                <p>A spicy meat curry cooked in a wok-like vessel, often enjoyed with naan.</p>
+                <p><strong>Location:</strong> Gawalmandi Food Street</p>
+              </div>
+              <div class="col-md-4">
+                <img src="images/lhr-3.jpg" class="img-fluid" alt="Lassi">
+                <h4>Lassi</h4>
+                <p>A refreshing yogurt-based drink, often served with breakfast.</p>
+                <p><strong>Location:</strong> Anarkali Bazaar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Peshawar Modal -->
+    <div class="modal fade" id="peshawarModal" tabindex="-1" aria-labelledby="peshawarModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="peshawarModalLabel">Peshawar Street Food</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Peshawar’s street food is known for its hearty and meat-based dishes. Some popular ones are:</p>
+            <div class="row">
+              <div class="col-md-4">
+                <img src="images/pesh-1.jpg" class="img-fluid" alt="Chapli Kebab">
+                <h4>Chapli Kebab</h4>
+                <p>A minced meat patty spiced with herbs and spices, usually served with naan.</p>
+                <p><strong>Location:</strong> Namak Mandi</p>
+              </div>
+              <div class="col-md-4">
+                <img src="images/pes-2.jpg" class="img-fluid" alt="Dumba Karahi">
+                <h4>Charsi Tikka</h4>
+                <p>Marinated beef or lamb skewered and grilled over charcoal, served with fresh naan bread and chutney.</p>
+                <p><strong>Location:</strong> Qissa Khwani Bazaar</p>
+              </div>
+              <div class="col-md-4">
+                <img src="images/pesh-3.jpg" class="img-fluid" alt="Kabuli Pulao">
+                <h4>Kabuli Pulao</h4>
+                <p>A flavorful rice dish cooked with meat, raisins, and carrots.</p>
+                <p><strong>Location:</strong> Charsadda Road</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</body>
+
+</html>
